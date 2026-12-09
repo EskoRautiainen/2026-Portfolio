@@ -1,0 +1,14 @@
+// Cloudflare Workers settings. The site is plain static files: Cloudflare runs `npm run build`
+// and serves ./dist as-is. Having this file stops Cloudflare from adding its Astro server adapter on every build.
+{
+  "name": "eskorautiainen",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" },
+  // Serve only on the real domain, not on *.workers.dev or preview URLs
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "eskorautiainen.dev", "custom_domain": true },
+    { "pattern": "www.eskorautiainen.dev", "custom_domain": true }
+  ]
+}

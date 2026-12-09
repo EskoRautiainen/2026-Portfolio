@@ -51,4 +51,4 @@ Name, e-mail, GitHub, LinkedIn and the résumé path are constants at the top of
 
 ## Deploy
 
-Cloudflare Pages, connected to this repo. Build command `npm run build`, output directory `dist`.
+Cloudflare Workers, connected to this repo (Workers & Pages → Create application → From Git repository). Build command `npm run build`, deploy command `npx wrangler deploy`. `wrangler.jsonc` tells Cloudflare to serve `dist/` as static files on eskorautiainen.dev and www.eskorautiainen.dev.
